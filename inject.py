@@ -1,8 +1,6 @@
-from lib2to3.pgen2.token import RPAR
 from os.path import exists
 import os
 import sys
-import tempfile
 from time import sleep
 import requests 
 
